@@ -1,0 +1,19 @@
+{
+  "name": "11221221ld",
+  "version": "1.0.0",
+  "description": "个人 Claude Code 插件市场",
+  "owner": {
+    "name": "11221221ld"
+  },
+  "plugins": [
+    {
+      "name": "senior-dev",
+      "source": "./plugins/senior-dev",
+      "description": "高级开发工程师：交付导向的工作流、代码自检清单与错误恢复纪律",
+      "version": "1.0.0",
+      "author": {
+        "name": "11221221ld"
+      }
+    }
+  ]
+}
